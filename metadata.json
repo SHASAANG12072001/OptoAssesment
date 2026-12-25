@@ -1,0 +1,6 @@
+{
+  "name": "OptoAssess — Clinical Visual Assessment Prototype",
+  "description": "Web-based clinical visual assessment prototype for myopic young adults featuring Visual Crowding, Flanker Interference, and the 48-item Computerised VPS Assessment with PDF Right/Wrong reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
